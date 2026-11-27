@@ -1,0 +1,686 @@
+
+/* ==========================================================
+   Y-TECH — RESPONSIVE DESIGN
+   Adaptation ordinateurs, tablettes et smartphones
+========================================================== */
+
+
+/* ==========================================================
+   01. GRANDS ÉCRANS ET ORDINATEURS PORTABLES
+========================================================== */
+
+@media screen and (max-width: 1200px) {
+
+    :root {
+        --container: 1080px;
+    }
+
+    .main-navigation {
+        gap: 22px;
+    }
+
+    .nav-list {
+        gap: 20px;
+    }
+
+    .about-grid {
+        gap: 60px;
+    }
+
+    .advantages-grid {
+        gap: 65px;
+    }
+
+    .contact-grid {
+        gap: 60px;
+    }
+
+    .footer-main {
+        gap: 35px;
+    }
+
+}
+
+
+/* ==========================================================
+   02. TABLETTES ET PETITS ORDINATEURS
+========================================================== */
+
+@media screen and (max-width: 1000px) {
+
+    .section-padding {
+        padding: 85px 0;
+    }
+
+    .header-container {
+        min-height: 78px;
+    }
+
+    .logo-image {
+        width: 130px;
+    }
+
+    .main-navigation {
+        gap: 18px;
+    }
+
+    .nav-list {
+        gap: 16px;
+    }
+
+    .nav-link {
+        font-size: 12px;
+    }
+
+    .header-cta {
+        padding: 12px 14px;
+        font-size: 11px;
+    }
+
+
+    /* HERO */
+
+    .hero-section {
+        min-height: 620px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr 0.35fr;
+        gap: 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 54px;
+    }
+
+
+    /* À PROPOS */
+
+    .about-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .service-image {
+        height: 210px;
+    }
+
+
+    /* AVANTAGES */
+
+    .advantages-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-grid {
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 35px;
+    }
+
+    .contact-form-wrapper {
+        padding: 28px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 45px;
+    }
+
+}
+
+
+/* ==========================================================
+   03. TABLETTES EN PORTRAIT
+========================================================== */
+
+@media screen and (max-width: 760px) {
+
+    .container {
+        width: min(100% - 36px, 600px);
+    }
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+
+    /* HEADER ET MENU MOBILE */
+
+    .header-container {
+        min-height: 72px;
+    }
+
+    .logo-image {
+        width: 125px;
+        max-height: 55px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        position: relative;
+        z-index: 1002;
+    }
+
+    .main-navigation {
+        position: absolute;
+        top: 100%;
+        left: 0;
+
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+
+        padding: 0 22px;
+
+        background: var(--white);
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-medium);
+
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-10px);
+
+        pointer-events: none;
+
+        transition:
+            opacity var(--transition),
+            transform var(--transition),
+            visibility var(--transition);
+    }
+
+    .main-navigation.active {
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+
+        pointer-events: auto;
+
+        padding: 20px 22px 25px;
+    }
+
+    .nav-list {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .nav-list li {
+        width: 100%;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-link {
+        display: block;
+        width: 100%;
+
+        padding: 14px 0;
+
+        font-size: 14px;
+    }
+
+    .nav-link::after {
+        display: none;
+    }
+
+    .header-cta {
+        width: 100%;
+        justify-content: center;
+
+        padding: 14px;
+        font-size: 13px;
+    }
+
+
+    /* HERO */
+
+    .hero-section {
+        min-height: auto;
+    }
+
+    .hero-container {
+        display: block;
+
+        padding-top: 90px;
+        padding-bottom: 85px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        max-width: 620px;
+
+        font-size: clamp(39px, 8vw, 54px);
+        letter-spacing: -1.8px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+        line-height: 1.85;
+    }
+
+    .hero-visual {
+        display: none;
+    }
+
+    .hero-signature {
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+
+    /* À PROPOS */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-introduction {
+        max-width: 100%;
+    }
+
+    .about-introduction .about-lead {
+        font-size: 20px;
+    }
+
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .service-image {
+        height: 180px;
+    }
+
+    .service-content {
+        padding: 22px;
+    }
+
+    .service-content h3 {
+        min-height: auto;
+        font-size: 18px;
+    }
+
+    .service-content p {
+        min-height: auto;
+        font-size: 13px;
+    }
+
+
+    /* AVANTAGES */
+
+    .advantages-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .advantages-intro h2 {
+        font-size: 36px;
+    }
+
+
+    /* RÉALISATIONS */
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* CTA */
+
+    .cta-section {
+        padding: 75px 0;
+    }
+
+    .cta-section h2 {
+        font-size: 36px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .contact-information {
+        max-width: 100%;
+    }
+
+    .contact-form-wrapper {
+        padding: 25px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+}
+
+
+/* ==========================================================
+   04. SMARTPHONES
+========================================================== */
+
+@media screen and (max-width: 540px) {
+
+    .container {
+        width: calc(100% - 36px);
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+
+    /* TITRES */
+
+    .section-eyebrow {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+        margin-bottom: 15px;
+    }
+
+    .section-heading {
+        margin-bottom: 32px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+        letter-spacing: -1px;
+    }
+
+    .section-heading > p {
+        font-size: 14px;
+    }
+
+
+    /* HERO */
+
+    .hero-container {
+        padding-top: 75px;
+        padding-bottom: 65px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(35px, 9vw, 45px);
+        letter-spacing: -1.5px;
+
+        margin-bottom: 20px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+        margin-bottom: 27px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .hero-signature {
+        margin-top: 28px;
+        font-size: 11px;
+    }
+
+
+    /* BOUTONS */
+
+    .btn {
+        min-height: 50px;
+        padding: 13px 18px;
+        font-size: 13px;
+    }
+
+
+    /* À PROPOS */
+
+    .about-introduction .about-lead {
+        font-size: 19px;
+    }
+
+    .about-introduction p {
+        font-size: 14px;
+    }
+
+    .value-item {
+        gap: 15px;
+        padding: 22px 0;
+    }
+
+    .value-item h3 {
+        font-size: 16px;
+    }
+
+    .value-item p {
+        font-size: 13px;
+    }
+
+
+    /* SERVICES */
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .service-image {
+        height: 220px;
+    }
+
+    .service-content {
+        padding: 24px;
+    }
+
+    .service-content h3 {
+        font-size: 20px;
+    }
+
+    .service-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+
+    /* AVANTAGES */
+
+    .advantages-intro h2 {
+        font-size: 31px;
+    }
+
+    .advantages-intro p {
+        font-size: 14px;
+    }
+
+    .advantage-item {
+        gap: 15px;
+        padding: 22px 0;
+    }
+
+    .advantage-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .advantage-item h3 {
+        font-size: 15px;
+    }
+
+    .advantage-item p {
+        font-size: 13px;
+    }
+
+
+    /* RÉALISATIONS */
+
+    .projects-empty {
+        padding: 45px 20px;
+    }
+
+    .projects-empty h3 {
+        font-size: 18px;
+    }
+
+
+    /* CTA */
+
+    .cta-section {
+        padding: 65px 0;
+    }
+
+    .cta-section h2 {
+        font-size: 31px;
+        letter-spacing: -1px;
+    }
+
+    .cta-section p {
+        font-size: 14px;
+    }
+
+
+    /* CONTACT */
+
+    .contact-information h3 {
+        font-size: 22px;
+    }
+
+    .contact-information > p {
+        font-size: 14px;
+    }
+
+    .contact-form-wrapper {
+        padding: 20px 16px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        font-size: 14px;
+    }
+
+
+    /* FOOTER */
+
+    .site-footer {
+        padding-top: 60px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 35px;
+
+        padding-bottom: 40px;
+    }
+
+    .footer-brand p {
+        max-width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+}
+
+
+/* ==========================================================
+   05. TRÈS PETITS SMARTPHONES
+========================================================== */
+
+@media screen and (max-width: 360px) {
+
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .hero-content h1 {
+        font-size: 33px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .cta-section h2 {
+        font-size: 28px;
+    }
+
+    .service-content {
+        padding: 20px;
+    }
+
+    .contact-form-wrapper {
+        padding: 17px 13px;
+    }
+
+}
+
+
+/* ==========================================================
+   06. PAYSAGE SUR SMARTPHONE
+========================================================== */
+
+@media screen and (max-width: 760px) and (orientation: landscape) {
+
+    .hero-container {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+}
